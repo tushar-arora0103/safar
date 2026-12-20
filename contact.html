@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Safarnama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Safarnama</a>
+      <label for="menu-toggle" class="menu-icon" tabindex="0">&#9776;</label>
+      <input type="checkbox" id="menu-toggle">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>Questions, trip ideas or collaborations? Write to me.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container intro">
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>Trip advice</option>
+          <option>Collaboration</option>
+          <option>Feedback</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+      <div>
+        <h2>Common questions</h2>
+        <details><summary>What is the best time to visit India?</summary><p>October to March suits most of the country. Visit Ladakh and Spiti from June to September.</p></details>
+        <details><summary>Is train travel safe for students?</summary><p>Yes. Book through IRCTC, prefer sleeper or 3AC, and keep your valuables with you.</p></details>
+        <details><summary>Can I share my own travel story?</summary><p>Yes, send it through this form and I'll get back to you.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Safarnama. Made with HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
